@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>登录</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1 class="title">欢迎登录</h1>
+      <p class="subtitle">请使用您的账号登录系统</p>
+
+      <!-- 登录表单 -->
+      <form id="login-form">
+        <div class="field">
+          <label>用户名</label>
+          <input id="username" type="text" placeholder="输入用户名" required />
+        </div>
+        <div class="field">
+          <label>密码</label>
+          <div class="password-wrap">
+            <input id="password" type="password" placeholder="输入密码" required />
+            <button type="button" class="toggle" id="togglePwd" aria-label="显示/隐藏密码">👁️</button>
+          </div>
+        </div>
+        <button class="btn" type="submit">登录</button>
+      </form>
+
+      <div id="message" class="message" role="status"></div>
+      <hr class="divider" />
+
+      <!-- 注册切换提示 -->
+      <div id="register-link" class="subtitle" style="text-align: center;">
+        还没有账号？<a href="#" id="show-register">立即注册</a>
+      </div>
+
+      <!-- 注册表单（默认隐藏） -->
+      <form id="register-form" style="display: none; margin-top: 16px;">
+        <h2 class="subtitle">注册新账号</h2>
+        <div class="field">
+          <label>用户名</label>
+          <input id="reg-username" type="text" placeholder="新用户名" required />
+        </div>
+        <div class="field">
+          <label>密码</label>
+          <input id="reg-password" type="password" placeholder="输入密码" required />
+        </div>
+        <div class="field">
+          <label>确认密码</label>
+          <input id="reg-confirm" type="password" placeholder="再次输入密码" required />
+        </div>
+        <button class="btn ghost" type="submit">注册</button>
+
+        <div class="subtitle" style="text-align: center; margin-top: 12px;">
+          已有账号？<a href="#" id="show-login">返回登录</a>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
